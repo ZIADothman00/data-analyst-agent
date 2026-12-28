@@ -1,0 +1,26 @@
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f5f7fa"
+textColor = "#191919"
+borderColor = "#e4e8ee"
+baseRadius = "10px"
+showWidgetBorder = true
+
+[server]
+address = "localhost"  # not reachable from other devices on the network
+maxUploadSize = 50
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme.sidebar]
+backgroundColor = "#10233f"
+secondaryBackgroundColor = "#1c3557"
+textColor = "#eef3fa"
+borderColor = "#34507a"
+primaryColor = "#6aabf1"
